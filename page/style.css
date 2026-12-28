@@ -49,6 +49,8 @@ body {
 }
 
 body {
+  margin: 0;
+  padding: 0;
   background: var(--bg);
   color: var(--fg);
   font: 13px/1.55 "Inter", "Segoe UI Variable", "Noto Sans SC", "PingFang SC", system-ui, -apple-system, sans-serif;

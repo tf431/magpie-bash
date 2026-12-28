@@ -18,7 +18,8 @@ magpie plugin add /path/to/magpie-bash
 
 ## 使用
 
-1. 在文本框里输入 bash 脚本，例如：
+1. 在 magpie 侧栏打开 **Bash 脚本**。
+2. 在文本框里输入 bash 脚本，例如：
 
    ```bash
    echo "hello, magpie"
@@ -26,11 +27,17 @@ magpie plugin add /path/to/magpie-bash
    ls -la
    ```
 
-2. 点击 **执行**（或按 `⌘/Ctrl + Enter`）。
-3. 输出框会实时显示执行结果；状态栏显示退出码和耗时。
-4. 执行中可以点 **停止**（或按 `Esc`）结束脚本。
+3. 点击 **执行**（或按 `⌘/Ctrl + Enter`）。
+4. 输出框会实时显示执行结果；状态栏显示退出码和耗时。
+5. 执行中可以点 **停止**（或按 `Esc`）结束脚本。
 
 脚本通过 `bash -l <临时文件>` 执行，工作目录默认是用户主目录（`$HOME`），会加载登录 shell 的配置（因此通常能用到 `~/.bash_profile` 里的 `PATH`）。
+
+## magpie web / 远程门户
+
+在 magpie web（包括经过门户反向代理的远程实例）里，插件页面不会跳转到本地服务地址，而是留在 magpie 的页面里，通过 magpie bridge 的 `asset` 通道访问插件自己的本地服务。这样即使门户的登录 cookie 是 `SameSite=Lax`、沙盒 iframe 跳转会丢 cookie，插件页面也能正常加载和执行。
+
+桌面端没有 web 服务地址时，页面会自动跳到 `http://127.0.0.1:<port>/` 的本地服务页面。
 
 ## 配置
 

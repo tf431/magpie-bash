@@ -1,6 +1,6 @@
 {
   "name": "magpie-bash",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "在 magpie 里写 bash 脚本、点击执行并查看输出。A bash script runner page plugin for magpie.",
   "type": "module",
   "main": "./index.mjs",
@@ -9,7 +9,6 @@
     "serve.mjs",
     "lib",
     "page",
-    "ui",
     "README.md"
   ],
   "engines": {
