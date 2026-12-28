@@ -1,0 +1,52 @@
+{
+  "name": "magpie-bash",
+  "version": "0.1.0",
+  "description": "在 magpie 里写 bash 脚本、点击执行并查看输出。A bash script runner page plugin for magpie.",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "serve.mjs",
+    "lib",
+    "page",
+    "ui",
+    "README.md"
+  ],
+  "engines": {
+    "magpie": ">=0.1.1340"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "magpie-page",
+    "bash",
+    "terminal"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "name": "Bash Runner",
+    "summary": {
+      "en": "Write a bash script, run it with one click, and see its output live.",
+      "zh": "在 magpie 里输入 bash 脚本，点击执行，并实时查看输出。"
+    },
+    "page": {
+      "title": "Bash Runner",
+      "titles": {
+        "en": "Bash Runner",
+        "zh": "Bash 脚本",
+        "zh-TW": "Bash 腳本"
+      },
+      "file": "page/index.html",
+      "icon": "page/icon.svg",
+      "service": {
+        "port": 3498,
+        "option": "port"
+      }
+    },
+    "options": {
+      "port": 3498
+    },
+    "permissions": [],
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxNzE4MWMiLz4KICA8cmVjdCB4PSI3IiB5PSI3IiB3aWR0aD0iNTAiIGhlaWdodD0iNTAiIHJ4PSIxMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2IzZDQ2IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxwYXRoIGQ9Ik0xOCAyM2wxMCA5LTEwIDkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdlZTc4NyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMzIgNDFoMTUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2U2ZWRmMyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg=="
+  }
+}

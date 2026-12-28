@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Bash 脚本</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">$</span>
+        <div class="brand-text">
+          <h1 id="title">Bash 脚本</h1>
+          <p id="subtitle">输入 bash 脚本，点击执行并查看输出</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="editor" aria-labelledby="script-label">
+      <div class="label-row">
+        <label id="script-label" for="script">脚本</label>
+        <span class="hint" id="shortcut-hint">⌘ / Ctrl + Enter 执行</span>
+      </div>
+      <textarea id="script" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" placeholder="echo &quot;hello, magpie&quot;&#10;pwd&#10;ls -la"></textarea>
+    </section>
+
+    <div class="toolbar">
+      <button id="run" class="btn primary" type="button">执行</button>
+      <button id="stop" class="btn danger" type="button" hidden>停止</button>
+      <button id="clear" class="btn ghost" type="button">清空</button>
+      <span id="status" class="status" role="status" aria-live="polite"></span>
+    </div>
+
+    <section class="output-card" aria-labelledby="output-label">
+      <div class="output-head">
+        <label id="output-label" for="output">输出</label>
+        <span id="meta" class="meta"></span>
+      </div>
+      <pre id="output" class="output" role="log" aria-live="polite" tabindex="0"></pre>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
